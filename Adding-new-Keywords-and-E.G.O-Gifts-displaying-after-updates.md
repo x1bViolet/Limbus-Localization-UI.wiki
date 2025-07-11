@@ -29,13 +29,13 @@ To make keywords properly highlightable on preview by [KeywordID] after their ad
     <img width="940" height="580" alt="image" src="https://github.com/user-attachments/assets/2b1a7db1-7227-4520-ab63-00207d9283d0" />
 
 - Move image to the `⇲ Assets Directory\[⇲] Limbus Images\E.G.O Gifts`.
-- Open `⇲ Assets Directory\[⇲] Limbus Images\E.G.O Gifts\⇲ Display Info.json` and add definition for E.G.O Gift according to its ID.
+- Open `⇲ Assets Directory\[⇲] Limbus Images\E.G.O Gifts\⇲ Display Info.json` file and add definition for E.G.O Gift according to its ID.
   - Important note: if E.G.O Gift has several upgrade levels with different IDs (E.g. 9001 first, 19001 with 29001 for '+' and '++' respectively), add single definition by first (9001) ID, these two others will be recognized automatically.
   - Example E.G.O Gift definition:
 
     <img width="741" height="309" alt="image" src="https://github.com/user-attachments/assets/04bc2405-7723-4bf2-b04e-27549d22a029" />
 
-  - As `"Image"` set downloaded image name, image file must be in `⇲ Assets Directory\[⇲] Limbus Images\E.G.O Gifts`.
+  - As `"Image"` set downloaded image name, image file must be inside `⇲ Assets Directory\[⇲] Limbus Images\E.G.O Gifts` directory.
   - Specify `"Affinity"`, `"Keyword"`, and `"Tier"` to make it display correctly:
     - `Affinity` possible values: `Wrath` / `Lust` / `Sloth` / `Gluttony` / `Gloom` / `Pride` / `Envy`
     - `Keyword` possible values: `-` / `Burn` / `Bleed` / `Poise` / `Tremor` / `Charge` / `Rupture` / `Sinking` / `Blunt` / `Slash` / `Pierce` / `Or any keyword ID`
