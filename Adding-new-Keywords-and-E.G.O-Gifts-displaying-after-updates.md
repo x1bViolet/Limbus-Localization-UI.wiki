@@ -38,5 +38,5 @@ To make keywords properly highlightable on preview by [KeywordID] after their ad
   - As `"Image"` set downloaded image name, image file must be in `⇲ Assets Directory\[⇲] Limbus Images\E.G.O Gifts`.
   - Specify `"Affinity"`, `"Keyword"`, and `"Tier"` to make it display correctly:
     - `Affinity` possible values: `Wrath` / `Lust` / `Sloth` / `Gluttony` / `Gloom` / `Pride` / `Envy`
-    - `Keyword` possible values: `Burn` / `Bleed` / `Poise` / `Tremor` / `Charge` / `Rupture` / `Sinking` / `Blunt` / `Slash` / `Pierce` / `*Or any keyword ID*`
+    - `Keyword` possible values: `-` / `Burn` / `Bleed` / `Poise` / `Tremor` / `Charge` / `Rupture` / `Sinking` / `Blunt` / `Slash` / `Pierce` / `*Or any keyword ID*`
     - `Tier` possible values: `-` / `1` / `2` / `3` / `4` / `5` / `EX`
