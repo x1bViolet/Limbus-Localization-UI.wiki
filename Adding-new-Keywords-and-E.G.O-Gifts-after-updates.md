@@ -10,8 +10,8 @@ To make keywords properly highlightable on preview by [KeywordID] after their ad
 - Download keyword `.png` image from [Wiki.gg Status Effects images category](https://limbuscompany.wiki.gg/wiki/Category:Status_Effects?fileuntil=Ammo+-+Atelier+Logic.png#mw-category-media) (Several pages of icons by alphabet) or [Organized Assets Drive](https://drive.google.com/drive/folders/1aotss7B1off9MUphMuBDdrK9rfVRf6y0) (Sort by change date) after some time when they will be added to them.
   - Wiki:
 
-    <img width="940" height="580" src="https://github.com/user-attachments/assets/5d7d2c5c-b792-4443-a85e-f3e46042cd33" />
-    <img width="940" height="580" src="https://github.com/user-attachments/assets/73892d9d-97f9-4ba9-b473-434ed49b0cc9" />
+    <img width="940" height="480" src="https://github.com/user-attachments/assets/5d7d2c5c-b792-4443-a85e-f3e46042cd33" />
+    <img width="940" height="480" src="https://github.com/user-attachments/assets/73892d9d-97f9-4ba9-b473-434ed49b0cc9" />
 - Move image to the `⇲ Assets Directory\[⇲] Limbus Images\Keywords` directory at program location.
 - **Rename** image to keyword ID.
 
