@@ -1,0 +1,2 @@
+# 1. [Adding new Keywords and E.G.O Gifts displaying after updates](https://github.com/x1bViolet/Limbus-Localization-UI/wiki/Adding-new-Keywords-and-E.G.O-Gifts-displaying-after-updates)
+# 2. [Configuration file setup](https://github.com/x1bViolet/Limbus-Localization-UI/wiki/Configuration-file-setup)
