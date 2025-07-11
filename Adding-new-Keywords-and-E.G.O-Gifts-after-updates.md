@@ -3,9 +3,9 @@ To make keywords properly highlightable on preview by [KeywordID] after their ad
 - Make sure you translated them in your `Bufs*.json` files and folder with this files **is** your `Keywords Directory` that defined in `⇲ Assets Directory\Configurazione^.json` inside your custom language properties that you selected.
   - Example with Fell Bullet effect for recent Yi Sang Identity:
 
-    <img width="1064" height="202" alt="Screenshot 2025-07-11 231535" src="https://github.com/user-attachments/assets/c931c16f-77fe-4003-b765-b4c455295600" />
+    <img width="1064" height="232" alt="Screenshot 2025-07-11 231535" src="https://github.com/user-attachments/assets/c931c16f-77fe-4003-b765-b4c455295600" />
 
-    <img width="1114" height="212" alt="Screenshot 2025-07-11 231726" src="https://github.com/user-attachments/assets/7f7fca68-36eb-479e-b03e-edf39bef133e" />
+    <img width="1114" height="242" alt="Screenshot 2025-07-11 231726" src="https://github.com/user-attachments/assets/7f7fca68-36eb-479e-b03e-edf39bef133e" />
 
 - Download keyword `.png` image from [Wiki.gg Status Effects images category](https://limbuscompany.wiki.gg/wiki/Category:Status_Effects?fileuntil=Ammo+-+Atelier+Logic.png#mw-category-media) (Several pages of icons by alphabet) or [Organized Assets Drive](https://drive.google.com/drive/folders/1aotss7B1off9MUphMuBDdrK9rfVRf6y0) (Sort by change date) after some time when they will be added to them.
   - Wiki:
