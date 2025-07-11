@@ -1,6 +1,6 @@
 # Keywords
 To make keywords properly highlightable on preview by [KeywordID] after their adding to game, these actions need to be done:
-- Make sure you translated them in your `Bufs*.json` files and folder with this files **is** your `Keywords Directory` that defined in `⇲ Assets Directory\Configurazione^.json` inside your custom language properties that you selected.
+- Make sure you translated them in your `Bufs*.json` files and folder with this files **is** your `Keywords Directory` that defined in `⇲ Assets Directory\Configurazione^.json` inside your custom language properties that you selected (Otherwise their name will be selected from fallback keywords directory files).
   - Example with Fell Bullet effect for recent Yi Sang Identity:
 
     <img width="1064" height="232" alt="Screenshot 2025-07-11 231535" src="https://github.com/user-attachments/assets/c931c16f-77fe-4003-b765-b4c455295600" />
