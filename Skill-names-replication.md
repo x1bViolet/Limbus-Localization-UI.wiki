@@ -126,3 +126,7 @@ Structure and values:
     ]
   }
   ```
+  To summarize main moments:
+    - `ID` or `Icon ID` refers the file from `⇲ Assets Directory\[⇲] Limbus Images\Skills\Icons` folder with png extension.
+    - You can write `Coin Power`, `Base Power`, and `Affinity` in Upties dictionary OR not attach the Upties at skill info and set them in `Characteristics` and `Specific` sections respectively (They will not be taken from these sections if Upties are attached to the skill info).
+    - By changing cetrain Attributes you can create custom skills preview info (But it needs to move desc to the correct position under the skill name replication). ((I mean `Hide 'anything that can be hidden': true` and `"Show Affinity Icon": true`, it make skill name repliaction similar with that ones from official identity previews))
