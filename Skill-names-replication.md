@@ -56,26 +56,28 @@ Structure and values:
   {
     "Skills Info": [
       {
-        "ID": null, // int
+        "ID": null, // int, must match the localization skill item id, icon is also by default associated with icon as "ID.png"
 
         "Icon ID": null,
         // string (Name of the file from '⇲ Assets Directory\[⇲] Limbus Images\Skills\Icons', not including .png extension)
         // "1031104_4" as example
-        // Points to the '⇲ Assets Directory\[⇲] Limbus Images\Skills\Icons\Limbus\Sinners\Identities\Don Quixote\Cinq Assoc. East Section 3\1031104_4.png\1031104_4.png' file
+        // Refers to: '⇲ Assets Directory\[⇲] Limbus Images\Skills\Icons\Limbus\Sinners\Identities\Don Quixote\Cinq Assoc. East Section 3\1031104_4.png'
         
         "Specific": {
           "Damage Type": "None", // string, Values: Blunt | Pierce | Slash
-          "Affinity": "None",    // string, Values: Wrath | Lust | Sloth | Gluttony | Gloom | Pride | Envy
           "Action": "Attack",    // string, Values: Attack | Guard | Evade | Counter
+
+          // Taken from here only if the skill does not have the "Upties" property!
+          "Affinity": "None",    // string, Values: Wrath | Lust | Sloth | Gluttony | Gloom | Pride | Envy | None
           
-          "Rank": 1,     // int, Values: 1~3 (Affects on frame ascent)
+          "Rank": 1,     // int, Values: 1 | 2 | 3, affects on frame form and copies amount
           "Copies": null // int, Custom copies amount, by default directly opposite to rank (Rank => Value: 1 => 3, 2 => 2, 3 => 1, other => 0)
         },
 
         "Characteristics": {
           // Set only positive values, minus coins set by "Coins Type" property
-          "Coin Power": 0, // int, taken from here only if the skill does not have the "Upties" property
-          "Base Power": 0, // int, taken from here only if the skill does not have the "Upties" property
+          "Coin Power": 0, // int, Taken from here only if the skill does not have the "Upties" property!
+          "Base Power": 0, // int, Taken from here only if the skill does not have the "Upties" property!
 
           "Coins List": ["Regular"], // List with strings, represents a coins sequence, Values: "Regular" | "Unbreakable"
           // Combined example: "Coins List": ["Regular", "Unbreakable", "Regular", "Unbreakable"]
@@ -84,7 +86,7 @@ Structure and values:
 
           "Attack Weight": 1,   // int, amount of squares after 'Atk Weight' label
           "Base Level": 55,     // int, base level that is shown for the skill, 55 by default
-          "Level Correction": 0 // int, value that is added to or subtracted from the Base Level
+          "Level Correction": 0 // int, value that is added to or subtracted from the Base Level, set a negative number for subtraction
         },
 
         "Attributes": {
@@ -99,7 +101,7 @@ Structure and values:
 
           "Hide 'Attack Weight'": false, // bool, disables Atk Weight displaying
 
-          "Show Affinity Icon": false,   // bool, enables affinity icon display before skill name
+          "Show Affinity Icon": false,   // bool, enables affinity icon display before skill name, shows icon if affinity is defined correctly
 
           "Override 'Base Power'": null, // string, override text for 'Base Power'
           "Override 'Coin Power'": null, // string, override text for 'Coin Power'
@@ -113,7 +115,7 @@ Structure and values:
 
             "Icon ID": null,  // string, explained above
             
-            "Affinity": null, // Affinity of skill on cetrain uptie level (Some guard skills can gain affinity on uptie 4)
+            "Affinity": null, // string, explained above, Affinity of skill on cetrain uptie level (Some guard skills can gain affinity on uptie 3/4)
             
             "Base Power": null, // int, Base Power from uptie
             "Coin Power": null  // int, Base Power from uptie
