@@ -1,6 +1,6 @@
 # Adding display of skill attributes
 There are currently 2 folders for special files:
-- `⇲ Assets Directory\[⇲] Limbus Images\Skills\[⇲] Display Info\Raw Json` — allocated for game data files. They can be found at Organized Assets Drive, [/Text/Json](https://drive.google.com/drive/folders/1RiPedCxRDQXRAy3koLw75kMRy_ebSfpB) path. File names usually contain 'skill' part: <img width="1006" height="631" alt="image" src="https://github.com/user-attachments/assets/92aa8201-274f-400c-8213-b8091594bcb7" />. Everything is recognized automatically, no additional actions are required with these files.
+- `⇲ Assets Directory\[⇲] Limbus Images\Skills\[⇲] Display Info\Raw Json` — allocated for game data files. They can be found at Organized Assets Drive, [/Text/Json](https://drive.google.com/drive/folders/1RiPedCxRDQXRAy3koLw75kMRy_ebSfpB) path. File names usually contain 'skill' part: <img alt="image" src="https://github.com/user-attachments/assets/92aa8201-274f-400c-8213-b8091594bcb7" />. Everything is recognized automatically, no additional actions are required with these files.
 - `⇲ Assets Directory\[⇲] Limbus Images\Skills\[⇲] Display Info\Constructor` — in it you can create simple .json files with a lighter structure, it can be suitable for custom skills or whatever. Example with Cinq Assoc. East Section 3 Don Quixote third skill inside skills list:
   ```json
   {
@@ -42,10 +42,10 @@ There are currently 2 folders for special files:
   Icon is associated with skill ID. Another icon can be referenced by the `"iconID"` property (string/int both) in the skill uptie. If referenced ID is `1030104_4`, program tries to find `1030104_4.png` file in `⇲ Assets Directory\[⇲] Limbus Images\Skills\Icons` folder (Any subfolders included), otherwise uses default icon from `⇲ Assets Directory\[⇲] Limbus Images\Skills\Icons\[⇲] Default`.
 - `⇲ Assets Directory\[⇲] Limbus Images\Skills\[⇲] Display Info\Constructor` acts the same, but icon ID can be referenced by string `"Icon ID"` property in skill or uptie (Two variations from `⇲ Assets Directory\[⇲] Limbus Images\Skills\[⇲] Display Info\Constructor\Examples` files):
   - >「Cinq Assoc. East Section 3」 Don Quixote.json`
-    <img width="825" height="350" alt="image" src="https://github.com/user-attachments/assets/d35042cc-fa51-4689-933d-cb28e3452f53" />
+    <img alt="image" src="https://github.com/user-attachments/assets/d35042cc-fa51-4689-933d-cb28e3452f53" />
 
   - >「Cinq Assoc. East Section 3」 Don Quixote (ALT Without Upties).json`
-    <img width="832" height="227" alt="image" src="https://github.com/user-attachments/assets/390ee1b8-9727-4ec0-b726-28efdd0cef0d" />
+    <img alt="image" src="https://github.com/user-attachments/assets/390ee1b8-9727-4ec0-b726-28efdd0cef0d" />
 
 # Constructor
 Files from this folder loads over IDs from Raw Json files. If the IDs match, the one from the Constructor folder will be selected (As in example with Don Quixote skills above).
