@@ -1,4 +1,4 @@
-# 1. Setup localization
+# Setup localization
 
 To begin with, you need to create several localization files and a special Skills Display Info file to customize the display of skills.
 Template available at [1.2:0 Pre-release](https://github.com/x1bViolet/Limbus-Localization-UI/releases/tag/LCLI1.2.0-PRE) as [Texts.Template.7z](https://github.com/x1bViolet/Limbus-Localization-UI/releases/download/LCLI1.2.0-PRE/Texts.Template.7z) archive.
@@ -10,7 +10,7 @@ Template available at [1.2:0 Pre-release](https://github.com/x1bViolet/Limbus-Lo
 - String variants: `Skills` | `Passives` | `Keywords` (-> BattleKeywords mode) | `Keywords (Bufs)` | `Keywords (BattleKeywords)` | `E.G.O Gifts`
 
 ---
-1. **Keywords**
+1. Keywords
 
     First of all it is worth starting with keywords, I recommend to create a folder somewhere and put there files starting with the line "Bufs" into which you have added temporary keywords for previews, this directory will be loaded over custom language on startup (Read further about `Additional Keywords Directory` to know how to use it):
     <img width="1314" height="950" alt="Untitled" src="https://github.com/user-attachments/assets/08d206fc-8baf-48c6-a9f8-ef199915c074" />
@@ -24,20 +24,20 @@ Template available at [1.2:0 Pre-release](https://github.com/x1bViolet/Limbus-Lo
 
     `Additional Keywords Directory` overwrites your custom and fallback localization values.
 
-2. **Passives**
+2. Passives
 
     It doesn't have any special requirements, it's just passives file
 
     <img width="621" height="519" alt="image" src="https://github.com/user-attachments/assets/b5a0c790-5083-45a1-b9be-a76564b47a0f" />
 
-3. **Skills**
+3. Skills
 
     Every skill must have only one uptie level with info (If there are many, only first will be readed as information).
     In skills after editing, I recommend adding the `Affinity` property to Uptie Level, as it will help you better navigate to drop-down lists when you select an ID from the localization and display information, coloring it into a corresponding sin:
 
     <img alt="image" src="https://github.com/user-attachments/assets/a2895d0f-9791-4c49-8b99-00fd08ddb349" /> <img alt="image" src="https://github.com/user-attachments/assets/f270f91e-b1b8-400d-97a5-f7d2b409a285" />
 
-4. **Skills Display Info**
+4. Skills Display Info
 
     The last step with files. These files have been added with the previous update so that the appearance of the skills can be written manually without game data files.
 
@@ -52,7 +52,7 @@ Template available at [1.2:0 Pre-release](https://github.com/x1bViolet/Limbus-Lo
     The only difference is that in this new mode, Base and Coin Power are disabled by default, as well as Atk Weight with Level number. It has only meaning that shows on this screenshot.
 
 
-# 2. Begin creating custom preview
+# Begin creating custom preview
 
 Basic things:
 - Names and texts font match the selected custom localization properties.
