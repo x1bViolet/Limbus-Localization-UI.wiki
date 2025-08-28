@@ -22,7 +22,8 @@ Template available at [1.2:0 Pre-release](https://github.com/x1bViolet/Limbus-Lo
         <img alt="image" src="https://github.com/user-attachments/assets/9243021d-dbba-4385-8348-137f45289c3f" />
 
     - You can also optionally place the cut keyword pictures in the folder `⇲ Assets Directory\[⇲] Limbus Images\Keywords` (Any subfolders in it are also taken into account), this will display keywords icons from the custom Bufs file shown above in the editor text if you want to (Requires compliance with the file name and keyword ID of the same file, the file format should be png).
-      <img width="1223" height="181" alt="image" src="https://github.com/user-attachments/assets/a4cfca0c-fd9f-4f8f-9169-8c49163f835c" />
+
+      <img alt="image" src="https://github.com/user-attachments/assets/a4cfca0c-fd9f-4f8f-9169-8c49163f835c" />
 
     `Additional Keywords Directory` overwrites your custom and fallback localization values.
 
@@ -30,7 +31,7 @@ Template available at [1.2:0 Pre-release](https://github.com/x1bViolet/Limbus-Lo
 
     It doesn't have any special requirements, it's just passives file
 
-    <imgalt="image" src="https://github.com/user-attachments/assets/b5a0c790-5083-45a1-b9be-a76564b47a0f" />
+    <img alt="image" src="https://github.com/user-attachments/assets/b5a0c790-5083-45a1-b9be-a76564b47a0f" />
 
 3. Skills
 
