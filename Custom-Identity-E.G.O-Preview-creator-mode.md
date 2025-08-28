@@ -13,12 +13,14 @@ Template available at [1.2:0 Pre-release](https://github.com/x1bViolet/Limbus-Lo
 1. Keywords
 
     First of all it is worth starting with keywords, I recommend to create a folder somewhere and put there files starting with the line "Bufs" into which you have added temporary keywords for previews, this directory will be loaded over custom language on startup (Read further about `Additional Keywords Directory` to know how to use it):
-    <img width="1314" height="950" alt="Untitled" src="https://github.com/user-attachments/assets/08d206fc-8baf-48c6-a9f8-ef199915c074" />
+    <img alt="Untitled" src="https://github.com/user-attachments/assets/08d206fc-8baf-48c6-a9f8-ef199915c074" />
     - To not touch `⇲ Assets Directory\[+] Keywords\Keyword Colors.T[-]` file to manually add colors for keywords, you just can add them inside json file itself for to each keyword (If the keyword is neutral, you may not write the color and then the default color will be brown (#9f6a3a)). This color will be taken for editor and keyword name display in new mode.
     - Once you done with keywords file, set directory with this file as `Additional Keywords Directory` in `Configurazione^.json` program's settings file:
       <img alt="Untitled 2" src="https://github.com/user-attachments/assets/cda22ccc-6604-4c5a-9e5b-0286b39646c4" />
       - You can also add a custom `SkillTag.json` file with same colors attaching scheme if you want to match the official images:
+
         <img alt="image" src="https://github.com/user-attachments/assets/9243021d-dbba-4385-8348-137f45289c3f" />
+
     - You can also optionally place the cut keyword pictures in the folder `⇲ Assets Directory\[⇲] Limbus Images\Keywords` (Any subfolders in it are also taken into account), this will display keywords icons from the custom Bufs file shown above in the editor text if you want to (Requires compliance with the file name and keyword ID of the same file, the file format should be png).
       <img width="1223" height="181" alt="image" src="https://github.com/user-attachments/assets/a4cfca0c-fd9f-4f8f-9169-8c49163f835c" />
 
@@ -28,7 +30,7 @@ Template available at [1.2:0 Pre-release](https://github.com/x1bViolet/Limbus-Lo
 
     It doesn't have any special requirements, it's just passives file
 
-    <img width="621" height="519" alt="image" src="https://github.com/user-attachments/assets/b5a0c790-5083-45a1-b9be-a76564b47a0f" />
+    <imgalt="image" src="https://github.com/user-attachments/assets/b5a0c790-5083-45a1-b9be-a76564b47a0f" />
 
 3. Skills
 
