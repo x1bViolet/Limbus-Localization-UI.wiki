@@ -49,7 +49,7 @@ To begin with, you need to create several localization files and a special Skill
 
     `(Name)` property will be shown in the drop-down list when choosing a skill constructor.
 
-    Examples can be found in [1.2:0 Release](https://github.com/x1bViolet/Limbus-Localization-UI/releases/tag/LCLI1.2.0) withing [Project.Examples.Wu.Branch.Yi.Sang.and.You.Branch.Sinclair.7z](https://github.com/x1bViolet/Limbus-Localization-UI/releases/download/LCLI1.2.0/Project.Examples.Wu.Branch.Yi.Sang.and.You.Branch.Sinclair.7z) attached archive file attached. (`「Heishou Pack - Wu Branch Adept」 Yi Sang\Yi Sang  ❰Skills Display Info❱.json` and `「Heishou Pack - You Branch」 Sinclair\Sinclair  ❰Skills Display Info❱.json` in archive)
+    Examples can be found at [1.2:0 Release](https://github.com/x1bViolet/Limbus-Localization-UI/releases/tag/LCLI1.2.0) within [Project.Examples.Wu.Branch.Yi.Sang.and.You.Branch.Sinclair.7z](https://github.com/x1bViolet/Limbus-Localization-UI/releases/download/LCLI1.2.0/Project.Examples.Wu.Branch.Yi.Sang.and.You.Branch.Sinclair.7z) archive file. (`「Heishou Pack - Wu Branch Adept」 Yi Sang\Yi Sang  ❰Skills Display Info❱.json` and `「Heishou Pack - You Branch」 Sinclair\Sinclair  ❰Skills Display Info❱.json` in archive)
 
     Full guide about possibilities of Constructor files can be found on another wiki page: https://github.com/x1bViolet/Limbus-Localization-UI/wiki/Skill-names-replication.
     
