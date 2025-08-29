@@ -94,7 +94,12 @@ You can collapse or expand sections by clicking on their headers.
 ---
 Change all other settings at your own discretion and don't forget to save your project.
 
-Some other advices:
+Advices:
+- For more precise adjustment through the sliders you can clamp the right or left part of the line and Thumb will start to shift to the side at 1px speed.
+- `Ctrl` + `F` to hide/show "[Column №1/2] Add item.." buttons.
+- Left-clicking on a section header collapses/expands it.
+- Saving current view as image still done via the button with the Canvas icon in the title bar.
+- This editor mode is different from the others, that is, you can switch to it at any time via the button shown above and go back without losing changes (For example, back to editing some skill or keyword).
 - If you creating E.G.O skill view (Change portrait type at 'Image parameters section'), change 'Text background fadeout softness' to zero and increase 'Allocated width for portrait'.
 - When you want to trim Skill icons from the official image, they should fit well with this approach (I repeat, the Skill icons are selected at the moment of creating the Display Info file via the "Icon ID" property):
     <img alt="image" src="https://github.com/user-attachments/assets/aa1cdeba-4c23-47ad-ac0b-9ff92cc49fe8" />
