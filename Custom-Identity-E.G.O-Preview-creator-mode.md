@@ -1,7 +1,6 @@
 # Setup localization
 
 To begin with, you need to create several localization files and a special Skills Display Info file to customize the display of skills.
-Template available at [1.2:0 Pre-release](https://github.com/x1bViolet/Limbus-Localization-UI/releases/tag/LCLI1.2.0-PRE) as [Texts.Template.7z](https://github.com/x1bViolet/Limbus-Localization-UI/releases/download/LCLI1.2.0-PRE/Texts.Template.7z) archive.
 ---
 
 > Notice: starting from 1.2:0 program version you can manually specify localization file type via special string property inside json after or before `dataList`. This eliminates the need to start the file name with 'Skills', 'Passive' or 'BattleKeywords' to match editor mode, so you can choose any names for these files: 
