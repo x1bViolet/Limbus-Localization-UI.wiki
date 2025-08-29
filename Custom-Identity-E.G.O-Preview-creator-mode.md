@@ -43,7 +43,7 @@ To begin with, you need to create several localization files and a special Skill
 
     The last step with files. These files have been added with the previous update so that the appearance of the skills can be written manually without game data files.
 
-    There you can see example of skill definitions within file, another one is available in 'Template' that described at start of this wiki page:
+    There you can see example of skill definitions within file:
 
     <img alt="image" src="https://github.com/user-attachments/assets/9f86d4d2-ebb8-4530-98e7-f723575a4d6b" />
 
